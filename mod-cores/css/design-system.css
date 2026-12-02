@@ -1,0 +1,58 @@
+:root{
+    /* Cores Globais da Interface (Menu Lateral) */
+    --ui-bg-sidebar: #010d2e;
+    --ui-border: #29292e;
+    --ui-text-title: #ffffff;
+    --ui-text-link: #a8a8b3;
+    --ui-link-hover-bg: #3b3b45;
+    --ui-link-active-bg: #7500c8;
+    --ui-link-active-text: #ffffff;
+
+    /* Cores e Estilos do FAQ (Tons mais claros que a Sidebar) */
+    --faq-bg: #0d1b3e;
+    --faq-card-bg: #16264f;
+    --faq-card-hover-bg: #1e3266;
+    --faq-border: #2a3e75;
+    --faq-border-neon: #7500c8;
+    --faq-border-neon-glow: #9d26ef;
+    --faq-text-title: #ffffff;
+    --faq-text-question: #e2e8f0;
+    --faq-text-answer: #94a3b8;
+    
+
+
+    /* Paleta do Sistema RGB */
+    --color-rgb-1: rgb(255, 0, 0);
+    --color-rgb-2: rgb(0, 255, 0);
+    --color-rgb-3: rgb(0, 0, 255);
+    --color-rgb-4: rgb(255, 255, 0);
+    --color-rgb-5: rgb(0, 255, 255);
+    --color-rgb-6: rgb(255, 0, 255);
+
+    /* Paleta do Sistema CMYK (Simulado em RGB/Hex) */
+    --color-cmyk-1: #e60000; 
+    --color-cmyk-2: #006b00; 
+    --color-cmyk-3: #0000ae; 
+    --color-cmyk-4: #dfdf05; 
+    --color-cmyk-5: #03e6e6; 
+    --color-cmyk-6: #d900d9; 
+
+    --color-instagram-1:  #FFD600; 
+    --color-instagram-2: #FF7A00; 
+    --color-instagram-3: #FF0069; 
+    --color-instagram-4: #D300C5; 
+    --color-instagram-5: #7638FA; 
+    
+    --color-google-1:  #4285F4; 
+    --color-google-2: #EA4335; 
+    --color-google-3: #FBBC05; 
+    --color-google-4: #34A853; 
+   
+
+
+
+
+
+
+
+}
